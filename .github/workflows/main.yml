@@ -16,3 +16,12 @@ jobs:
           # one cache per target triple, so a native test job does not evict this one
           key: wasm32
           cache-on-failure: true
+
+      # Run your project's build step, if required
+      - name: Build
+        run: npm ci && npm run build
+      - name: Deploy Worker
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
