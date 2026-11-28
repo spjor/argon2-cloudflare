@@ -4,3 +4,8 @@ compatibility_date = "2023-03-22"
 
 [build]
 command = "cargo install -q \"worker-build@^0.8\" && worker-build --release"
+
+[observability.logs]
+enabled = true
+invocation_logs = true
+persist = true
