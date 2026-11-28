@@ -4,9 +4,9 @@
 	"private": true,
 	"scripts": {
 		"test": "node tests/smoke.mjs",
-		"build": "cargo install \"worker-build@^0.8\" && worker-build --release",
+		"build": "cargo install -q \"worker-build@^0.9\" && worker-build --release",
 		"dev": "wrangler dev",
-		"deploy": "cargo install worker-build ; wrangler deploy"
+		"deploy": "cargo install -q \"worker-build@^0.9\" && worker-build --release ; wrangler deploy"
 	},
 	"devDependencies": {
 		"wrangler": "^4.131.1"
