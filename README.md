@@ -2,6 +2,7 @@
 Cloudflare worker for hashing and verifying passwords with argon2.
 Can be used via a service binding.
 
+fly!
 
 ## Dev
 
