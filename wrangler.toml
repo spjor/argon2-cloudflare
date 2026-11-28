@@ -1,5 +1,5 @@
 name = "argon2-cloudflare"
-main = "build/worker/.tmp/index.js"
+main = "build/.tmp/index.js"
 compatibility_date = "2026-08-22"
 
 [build]
