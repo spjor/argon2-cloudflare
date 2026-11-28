@@ -4,6 +4,7 @@
 	"private": true,
 	"scripts": {
 		"test": "node tests/smoke.mjs",
+		"build": "cargo install \"worker-build@^0.8\" && worker-build --release",
 		"dev": "wrangler dev",
 		"deploy": "cargo install worker-build ; wrangler deploy"
 	},
